@@ -1,0 +1,1 @@
+{"name":"bad","private":true,"type":"module","scripts":{"dev":"vite"},"dependencies":{"left-pad":"99.99.99"},"devDependencies":{"vite":"5.4.10"}}
